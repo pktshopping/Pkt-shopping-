@@ -1,0 +1,6 @@
+{
+  "name": "PKT Oils & Masala",
+  "description": "Hyperlocal Pattukkottai store for pure cold-pressed chekku oils and traditional homemade Tamil masalas with direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
